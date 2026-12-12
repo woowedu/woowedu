@@ -23,7 +23,7 @@
 
 ### 📂 En aquest GitHub
 
-Recursos i tutorials dels nostres cursos. Aviat hi trobaràs els primers materials.
+Recursos i tutorials dels nostres cursos.
 
 ### 📍 On som
 
