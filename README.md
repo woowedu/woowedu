@@ -6,7 +6,7 @@
 
 🎓 Online i presencial · 🏅 Centre examinador ACTIC
 
-[🌐 woow.edu.es](https://woow.edu.es) · [✉️ info@woow.cat](mailto:info@woow.cat)
+[🌐 woow.edu.es](https://woow.edu.es) · [✉️ info@woow.edu.es](mailto:info@woow.edu.es)
 
 </div>
 
